@@ -1,6 +1,7 @@
 ## Changes in V1.0.0 Beta 002
 
 * Implemented monster_generic head turn support (Thanks vasiavasiavasia95)
+* Fixed scientists changing heads when healing player (not in vanilla) (Thanks OpenRift412)
 
 ## Changes in V1.0.0 Beta 001
 
