@@ -2,6 +2,7 @@
 
 * Implemented monster_generic head turn support (Thanks vasiavasiavasia95)
 * Properly check if player should be frozen on restore
+* Fixed script in `ba_yard4a` that relied on a bug to break frozen Alien Slaves out of their frozen animation (halflife issue [[#3061|https://github.com/ValveSoftware/halflife/issues/3061]])
 
 ### Code cleanup
 
