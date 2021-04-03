@@ -7,8 +7,8 @@
 
 ### Code cleanup
 
-* Remove void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
-* Use override specifier where needed (clang-tidy modernize-use-override)
+* Removed void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
+* Used override specifier where needed (clang-tidy modernize-use-override)
 
 ## Changes in V1.0.0 Beta 001
 
