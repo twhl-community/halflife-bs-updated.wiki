@@ -1,5 +1,7 @@
 ## Changes in V1.0.0 Beta 002
 
+All changes from Half-Life Updated up until Beta 5 are included: https://github.com/Solokiller/halflife-updated/wiki/Changelog
+
 * Implemented monster_generic head turn support (Thanks vasiavasiavasia95)
 * Properly check if player should be frozen on restore
 * Fixed script in `ba_yard4a` that relied on a bug to break frozen Alien Slaves out of their frozen animation (halflife issue [[#3061|https://github.com/ValveSoftware/halflife/issues/3061]])
@@ -11,8 +13,6 @@
 * Used override specifier where needed (clang-tidy modernize-use-override)
 
 ## Changes in V1.0.0 Beta 001
-
-All changes from Half-Life Updated up until Beta 4 are included: https://github.com/Solokiller/halflife-updated/wiki/Changelog
 
 * Added tool to convert Blue Shift BSP files to standard Half-Life BSP format
 * Fixed game potentially crashing when saving and/or loading the game in ba_outro (halflife issue [[#1014|https://github.com/ValveSoftware/halflife/issues/1014]])
