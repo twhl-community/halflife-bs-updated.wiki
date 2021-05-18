@@ -1,3 +1,7 @@
+## Changes in V1.0.0 Beta 003
+
+* Added rosenberg.cpp to Linux Makefile
+
 ## Changes in V1.0.0 Beta 002
 
 All changes from Half-Life Updated up until Beta 5 are included: https://github.com/Solokiller/halflife-updated/wiki/Changelog
