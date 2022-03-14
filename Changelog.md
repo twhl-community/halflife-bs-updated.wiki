@@ -1,3 +1,9 @@
+## Changes in V1.0.0 Beta 006
+
+All changes from Half-Life Updated up until Beta 9 are included: https://github.com/SamVanheer/halflife-updated/wiki/Changelog#changes-in-v100-beta-009
+
+* Applied bug fixing work done for Half-Life Updated to this project as well
+
 ## Changes in V1.0.0 Beta 005
 
 All changes from Half-Life Updated up until Beta 8 are included: https://github.com/SamVanheer/halflife-updated/wiki/Changelog#changes-in-v100-beta-008
