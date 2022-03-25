@@ -8,7 +8,7 @@ TODO: add beta 006 changes when it has released.
 
 ## Other
 
-* Fixed game potentially crashing when saving and/or loading the game in ba_outro (halflife issue [[#1014|https://github.com/ValveSoftware/halflife/issues/1014]])
+* Fixed game potentially crashing when saving and/or loading the game in ba_outro (halflife issue [#1014](https://github.com/ValveSoftware/halflife/issues/1014))
 
 ### Code cleanup
 
@@ -21,5 +21,5 @@ TODO: add beta 006 changes when it has released.
 
 ## Game installation
 
-* Fixed script in `ba_yard4a` that relied on a bug to break frozen Alien Slaves out of their frozen animation (halflife issue [[#3061|https://github.com/ValveSoftware/halflife/issues/3061]])
-* Fixed LD and HD Revolver models not playing the reload sound (halflife issue [[2351|https://github.com/ValveSoftware/halflife/issues/2351]])
+* Fixed script in `ba_yard4a` that relied on a bug to break frozen Alien Slaves out of their frozen animation (halflife issue [#3061](https://github.com/ValveSoftware/halflife/issues/3061))
+* Fixed LD and HD Revolver models not playing the reload sound (halflife issue [#2351](https://github.com/ValveSoftware/halflife/issues/2351))
