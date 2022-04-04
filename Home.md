@@ -1,1 +1,1 @@
-Welcome to the halflife-bs-updated wiki!
+See the [wiki for Half-Life Updated](https://github.com/SamVanheer/halflife-updated/wiki) for more information.
