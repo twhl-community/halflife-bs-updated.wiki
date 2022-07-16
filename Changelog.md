@@ -1,3 +1,10 @@
+## Changes in V1.0.0 Beta 009
+
+All changes from Half-Life Updated up until Beta 12 are included: https://github.com/SamVanheer/halflife-updated/wiki/Changelog#changes-in-v100-beta-012
+
+* Applied bug fixing work done for Half-Life Updated to this project as well
+* Added Blue Shift FGD [#2](https://github.com/SamVanheer/halflife-bs-updated/pull/2) (Thanks [Veinhelm](https://github.com/Veinhelm))
+
 ## Changes in V1.0.0 Beta 008
 
 All changes from Half-Life Updated up until Beta 11 are included: https://github.com/SamVanheer/halflife-updated/wiki/Changelog#changes-in-v100-beta-011
