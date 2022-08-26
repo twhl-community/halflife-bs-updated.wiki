@@ -16,6 +16,7 @@ See the full changelog for Half-Life Updated for changes shared with the base ga
 ## Project changes
 
 * Added tool to convert Blue Shift BSP files to standard Half-Life BSP format
+* Added Blue Shift FGD [#2](https://github.com/SamVanheer/halflife-bs-updated/pull/2) (Thanks [Veinhelm](https://github.com/Veinhelm))
 
 ## Game installation
 
