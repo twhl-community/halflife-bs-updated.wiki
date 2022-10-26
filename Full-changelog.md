@@ -4,6 +4,12 @@ Fixes for bugs introduced in beta builds are not included in this list.
 
 See the full changelog for Half-Life Updated for changes shared with the base game: https://github.com/SamVanheer/halflife-updated/wiki/Full-changelog
 
+## Weapons
+
+### MP5
+
+* Fixed MP5 shooting animations sometimes playing a deploy animation [#78](https://github.com/SamVanheer/halflife-op4-updated/issues/78)
+
 ## Other
 
 * Fixed game potentially crashing when saving and/or loading the game in ba_outro (halflife issue [#1014](https://github.com/ValveSoftware/halflife/issues/1014))
